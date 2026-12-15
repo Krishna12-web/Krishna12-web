@@ -17,7 +17,8 @@ function seededRand(seed) {
 export async function renderHeaderCard({ config, avatarGrid, palette, mode }) {
   const width = 1280;
   const height = 420;
-  const shades = buildSevenShades(palette.squares, mode);
+  const hSquares = palette.headerSquares || palette.squares;
+  const shades = buildSevenShades(hSquares, mode);
 
   // Left: 40x40 portrait grid
   const pCell = 8;
@@ -31,7 +32,7 @@ export async function renderHeaderCard({ config, avatarGrid, palette, mode }) {
       const rawIdx = avatarGrid[y][x];
       const fill =
         rawIdx === 0
-          ? palette.squares[0]
+          ? hSquares[0]
           : shades[mode === 'light' ? rawIdx - 1 : 7 - rawIdx];
       const delay = ((x + y) * 0.022).toFixed(2);
       avatarRects.push(
@@ -56,14 +57,14 @@ export async function renderHeaderCard({ config, avatarGrid, palette, mode }) {
       const rand = seededRand(r * 101 + c * 37);
       const bgLevel = rand < 0.55 ? 0 : rand < 0.85 ? 1 : 2;
       nameRects.push(
-        `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${palette.squares[bgLevel]}"/>`
+        `<rect x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${hSquares[bgLevel]}"/>`
       );
 
       if (nameGrid[r][c]) {
         const delay = (c * 0.035 + r * 0.015).toFixed(2);
         const sweepDelay = (c * 0.04).toFixed(2);
         nameRects.push(
-          `<rect class="name-sq" style="animation-delay:${delay}s, ${sweepDelay}s" x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${palette.squares[3]}"/>`
+          `<rect class="name-sq" style="animation-delay:${delay}s, ${sweepDelay}s" x="${x}" y="${y}" width="${nCell}" height="${nCell}" rx="3" fill="${hSquares[3]}"/>`
         );
       }
     }
@@ -82,7 +83,7 @@ export async function renderHeaderCard({ config, avatarGrid, palette, mode }) {
   const locY = roleY + roleLines.length * 26 + 22;
   const locBlock = `
     <g transform="translate(425, ${locY - 13})">
-      <rect x="0" y="2" width="12" height="12" rx="2" fill="${palette.squares[3]}"/>
+      <rect x="0" y="2" width="12" height="12" rx="2" fill="${hSquares[3]}"/>
       <rect x="3" y="5" width="6" height="6" rx="1" fill="${palette.card}"/>
       <text x="22" y="13" font-size="14" font-weight="700" fill="${palette.secondary}">${escapeXml(config.location)}  ·  @${escapeXml(config.username)}</text>
     </g>
@@ -97,9 +98,9 @@ export async function renderHeaderCard({ config, avatarGrid, palette, mode }) {
         nameSweep 12s ease-in-out infinite;
     }
     @keyframes nameSweep {
-      0%, 20% { fill: ${palette.squares[3]}; }
-      28% { fill: ${palette.squares[4]}; filter: brightness(1.18); }
-      38%, 100% { fill: ${palette.squares[3]}; filter: brightness(1); }
+      0%, 20% { fill: ${hSquares[3]}; }
+      28% { fill: ${hSquares[4]}; filter: brightness(1.18); }
+      38%, 100% { fill: ${hSquares[3]}; filter: brightness(1); }
     }
   `;
 

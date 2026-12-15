@@ -106,14 +106,16 @@
       "border": "#EAD3CC",
       "text": "#1E0B0C",
       "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "headerSquares": ["#E6EFE8", "#9BE9A8", "#40C463", "#2DA44E", "#116329"]
     },
     "dark": {
       "card": "#140A0B",
       "border": "#2E1A1C",
       "text": "#FBF3EC",
       "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "headerSquares": ["#142018", "#0E4429", "#006D32", "#26A641", "#39D353"]
     }
   }
 }

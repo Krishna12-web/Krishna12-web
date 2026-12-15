@@ -44,7 +44,7 @@ export function buildSevenShades(squares, mode) {
       lerpColor(s2, s3, 0.5),
       s3,
       s4,
-      lerpColor(s4, '#2A0305', 0.45),
+      lerpColor(s4, '#000000', 0.45),
     ];
   }
   // Dark mode: flipped so dark hair/shadows are dim & skin highlights are bright
