@@ -1,0 +1,119 @@
+{
+  "username": "Krishna12-web",
+  "name": "Krishna",
+  "role": "AI/ML Developer who builds intelligent applications, research-driven solutions, and polished full-stack experiences.",
+  "location": "Meerut, India",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "type": "build",
+      "date": "2026-12",
+      "message": "Developing a machine learning-based genomics platform using ClinVar data, feature engineering, and gradient-boosting models."
+    },
+    {
+      "type": "learn",
+      "date": "2026-06",
+      "message": "Exploring trustworthy AI, scientific machine learning, Bayesian optimization, LLMs, and intelligent autonomous systems."
+    },
+    {
+      "type": "ship",
+      "date": "2025-09",
+      "message": "Built AI prototypes including NeuroVessel AI, EmotiFriend, and AURA AI Indicator, applying ML and generative AI to real-world problems."
+    },
+    {
+      "type": "start",
+      "date": "2024-01",
+      "message": "Started my AI/ML journey in 2024 with Python and machine learning, growing through hands-on projects, research exploration, hackathons, and developer communities."
+    }
+  ],
+  "stack": [
+    "Python",
+    "NumPy",
+    "Pandas",
+    "Scikit-learn",
+    "PyTorch",
+    "XGBoost",
+    "LightGBM",
+    "CatBoost",
+    "Hugging Face Transformers",
+    "OpenCV",
+    "Jupyter Notebook",
+    "Google Colab",
+    "Kaggle",
+    "FastAPI",
+    "Git",
+    "GitHub"
+  ],
+  "projects": [
+    {
+      "name": "NeuroVessel-AI2",
+      "link": "https://github.com/Krishna12-web/NeuroVessel-AI2",
+      "description": "Dual-core medical diagnostic ecosystem automating 3D Brain MRI and 2D retinal scan segmentation with AI triage.",
+      "language": "Python",
+      "tags": ["Medical AI", "PyTorch", "Segmentation"]
+    },
+    {
+      "name": "EchoGuard",
+      "link": "https://github.com/Krishna12-web/EchoGuard",
+      "description": "Intelligent audio and signal monitoring system for real-time anomaly detection and automated alerting.",
+      "language": "Python",
+      "tags": ["Deep Learning", "Audio ML", "FastAPI"]
+    },
+    {
+      "name": "NextStep-AI",
+      "link": "https://github.com/Krishna12-web/NextStep-AI",
+      "description": "AI-powered career and learning path assistant delivering personalized roadmaps and skill gap analysis.",
+      "language": "Python",
+      "tags": ["LLMs", "NLP", "Full-Stack"]
+    },
+    {
+      "name": "Sage-Ledger",
+      "link": "https://github.com/Krishna12-web/Sage-Ledger",
+      "description": "Smart financial tracking and analytics application combining automated categorization with predictive insights.",
+      "language": "Python",
+      "tags": ["ML Analytics", "FastAPI", "Data"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "@Krishna12-web",
+      "url": "https://github.com/Krishna12-web",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "krishna-saini-tech",
+      "url": "https://www.linkedin.com/in/krishna-saini-tech/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "ksainiconnect@gmail.com",
+      "url": "mailto:ksainiconnect@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "Repositories",
+      "sublabel": "Explore code",
+      "url": "https://github.com/Krishna12-web?tab=repositories",
+      "icon": "repos"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
